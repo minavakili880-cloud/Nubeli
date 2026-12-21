@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+<title id="title">NUBELI</title>
+<desc id="desc">A slim, continuous multicolour N threads behind the playful letters UBELI.</desc>
+<defs>
+<linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#40B7AC"/>
+<stop offset=".13" stop-color="#FFC555"/>
+<stop offset=".52" stop-color="#FFC555"/>
+<stop offset=".77" stop-color="#FF886F"/>
+<stop offset="1" stop-color="#8E80D7"/>
+</linearGradient>
+</defs>
+<path d="M82 310V79L478 310V79" fill="none" stroke="url(#ribbon)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial Rounded MT Bold, Trebuchet MS, sans-serif" font-weight="900" font-size="92" text-anchor="middle" stroke="#FFFCF5" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill">
+<text x="158" y="230" fill="#FF886F" transform="rotate(-6 158 230)">U</text>
+<text x="224" y="225" fill="#8E80D7" transform="rotate(4 224 225)">B</text>
+<text x="285" y="233" fill="#E69931" transform="rotate(-4 285 233)">E</text>
+<text x="342" y="224" fill="#40B7AC" transform="rotate(5 342 224)">L</text>
+<text x="391" y="230" fill="#D66D9E" transform="rotate(-4 391 230)">I</text>
+</g>
+<circle cx="422" cy="133" r="8" fill="#FFC555"/>
+<path d="M240 91v23m-11-11h22" stroke="#D66D9E" stroke-width="7" stroke-linecap="round"/>
+<circle cx="165" cy="272" r="7" fill="#8E80D7"/>
+</svg>
