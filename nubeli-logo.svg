@@ -10,7 +10,7 @@
 <stop offset="1" stop-color="#8E80D7"/>
 </linearGradient>
 </defs>
-<path d="M82 310V79L478 310V79" fill="none" stroke="url(#ribbon)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 310V79L478 310V79" fill="none" stroke="url(#ribbon)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
 <g font-family="Arial Rounded MT Bold, Trebuchet MS, sans-serif" font-weight="900" font-size="92" text-anchor="middle" stroke="#FFFCF5" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill">
 <text x="158" y="230" fill="#FF886F" transform="rotate(-6 158 230)">U</text>
 <text x="224" y="225" fill="#8E80D7" transform="rotate(4 224 225)">B</text>
